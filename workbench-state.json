@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-11-30T02:06:54.360Z"
+    "lastSync": "2026-11-30T02:07:56.204Z"
   },
   "categories": {
     "学习": {
@@ -1715,7 +1715,7 @@
     },
     {
       "id": "nmx2mn3b8lfmmi",
-      "title": "预约模拟考",
+      "title": "预约期末考",
       "source": "学习",
       "important": true,
       "urgent": true,
