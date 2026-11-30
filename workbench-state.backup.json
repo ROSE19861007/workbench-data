@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-11-27T08:13:47.547Z"
+    "lastSync": "2026-11-29T06:34:46.524Z"
   },
   "categories": {
     "学习": {
@@ -273,7 +273,7 @@
                           "due": "2026-11-27",
                           "important": true,
                           "urgent": false,
-                          "done": false,
+                          "done": true,
                           "inQuadrant": true,
                           "note": "2026秋学期课程表：个案工作，线上直播，19:00-20:30，教室 1-303。",
                           "url": "https://www.eeo.cn/client/invoke/index.html"
@@ -978,22 +978,6 @@
       "url": ""
     },
     {
-      "id": "nmvjfqm7l3zww2",
-      "title": "制作项目合同财务全流程跟踪skill",
-      "source": "项目",
-      "important": true,
-      "urgent": false,
-      "due": "",
-      "dueTime": "",
-      "remind": false,
-      "remindLead": 5,
-      "done": false,
-      "note": "",
-      "inQuadrant": true,
-      "enabled": true,
-      "url": ""
-    },
-    {
       "id": "nmvjfqm7mh64sb",
       "title": "整理小升初会议资料",
       "source": "事务",
@@ -1467,7 +1451,7 @@
       "dueTime": "",
       "remind": true,
       "remindLead": 5,
-      "done": false,
+      "done": true,
       "note": "",
       "inQuadrant": true,
       "enabled": true,
@@ -1720,7 +1704,7 @@
       "important": true,
       "urgent": true,
       "due": "2026-11-30",
-      "dueTime": "19:00",
+      "dueTime": "08:30",
       "remind": true,
       "remindLead": 5,
       "done": false,
