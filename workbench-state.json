@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-03T06:19:23.029Z"
+    "lastSync": "2026-12-03T06:19:39.092Z"
   },
   "categories": {
     "学习": {
@@ -1764,7 +1764,7 @@
     {
       "id": "nmx75zrnptep6c",
       "title": "修改九十叶合同",
-      "source": "事务",
+      "source": "项目",
       "important": true,
       "urgent": true,
       "due": "",
