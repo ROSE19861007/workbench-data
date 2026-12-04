@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-04T11:14:57.841Z"
+    "lastSync": "2026-12-04T11:15:03.905Z"
   },
   "categories": {
     "学习": {
@@ -188,7 +188,7 @@
                           "due": "2026-12-04",
                           "important": true,
                           "urgent": false,
-                          "done": false,
+                          "done": true,
                           "inQuadrant": true,
                           "note": "2026秋学期课程表：社会心理学，线上直播，19:00-20:30，教室 1-408。",
                           "url": "https://www.eeo.cn/client/invoke/index.html"
@@ -384,7 +384,7 @@
                           "due": "2026-12-03",
                           "important": true,
                           "urgent": false,
-                          "done": false,
+                          "done": true,
                           "inQuadrant": true,
                           "note": "2026秋学期课程表：老年社会工作，线上直播，19:00-20:30，教室 1-303。",
                           "url": "https://www.eeo.cn/client/invoke/index.html"
@@ -1771,7 +1771,7 @@
       "dueTime": "",
       "remind": true,
       "remindLead": 5,
-      "done": false,
+      "done": true,
       "note": "",
       "inQuadrant": true,
       "enabled": true,
