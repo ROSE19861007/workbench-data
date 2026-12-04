@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-04T03:08:55.607Z"
+    "lastSync": "2026-12-04T06:48:26.900Z"
   },
   "categories": {
     "学习": {
@@ -1798,6 +1798,22 @@
       "title": "薛老师寒假班报名",
       "source": "家庭",
       "important": true,
+      "urgent": true,
+      "due": "",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": false,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmx8mh2xk12ptx",
+      "title": "保险理赔询问",
+      "source": "家庭",
+      "important": false,
       "urgent": true,
       "due": "",
       "dueTime": "",
