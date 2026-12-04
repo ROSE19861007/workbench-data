@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-03T06:19:39.092Z"
+    "lastSync": "2026-12-04T02:17:33.370Z"
   },
   "categories": {
     "学习": {
@@ -1767,6 +1767,22 @@
       "source": "项目",
       "important": true,
       "urgent": true,
+      "due": "",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": false,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmx8csp9wa1h1x",
+      "title": "个人保单工作台",
+      "source": "项目",
+      "important": true,
+      "urgent": false,
       "due": "",
       "dueTime": "",
       "remind": true,
