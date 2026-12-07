@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-07T11:55:59.289Z"
+    "lastSync": "2026-12-07T11:56:14.373Z"
   },
   "categories": {
     "学习": {
@@ -1908,6 +1908,22 @@
     {
       "id": "nmxd7r6dspau3y",
       "title": "修童军身份证照片",
+      "source": "项目",
+      "important": true,
+      "urgent": true,
+      "due": "",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": false,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmxd7r6dtg3jz3",
+      "title": "修营业执照",
       "source": "项目",
       "important": true,
       "urgent": true,
