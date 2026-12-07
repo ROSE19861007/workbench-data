@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-07T11:56:14.373Z"
+    "lastSync": "2026-12-07T11:56:28.087Z"
   },
   "categories": {
     "学习": {
@@ -1899,7 +1899,7 @@
       "dueTime": "",
       "remind": true,
       "remindLead": 5,
-      "done": false,
+      "done": true,
       "note": "",
       "inQuadrant": true,
       "enabled": true,
@@ -1915,7 +1915,7 @@
       "dueTime": "",
       "remind": true,
       "remindLead": 5,
-      "done": false,
+      "done": true,
       "note": "",
       "inQuadrant": true,
       "enabled": true,
@@ -1927,6 +1927,22 @@
       "source": "项目",
       "important": true,
       "urgent": true,
+      "due": "",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": true,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmxd7r6du33lal",
+      "title": "修欧门店照片",
+      "source": "项目",
+      "important": true,
+      "urgent": false,
       "due": "",
       "dueTime": "",
       "remind": true,
