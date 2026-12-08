@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-07T11:56:28.087Z"
+    "lastSync": "2026-12-07T13:01:52.993Z"
   },
   "categories": {
     "学习": {
@@ -1948,6 +1948,38 @@
       "remind": true,
       "remindLead": 5,
       "done": false,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmxda3q5knue5v",
+      "title": "继光湖州龙之梦店合同。",
+      "source": "项目",
+      "important": true,
+      "urgent": true,
+      "due": "",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": true,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmxda3q5lh630l",
+      "title": "美的台发票。",
+      "source": "事务",
+      "important": false,
+      "urgent": true,
+      "due": "",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": true,
       "note": "",
       "inQuadrant": true,
       "enabled": true,
