@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-08T08:50:56.674Z"
+    "lastSync": "2026-12-09T14:36:06.561Z"
   },
   "categories": {
     "学习": {
@@ -1980,6 +1980,22 @@
       "remind": true,
       "remindLead": 5,
       "done": true,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmxg8dqy92hzgj",
+      "title": "致电老龄协会",
+      "source": "事务",
+      "important": true,
+      "urgent": true,
+      "due": "",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": false,
       "note": "",
       "inQuadrant": true,
       "enabled": true,
