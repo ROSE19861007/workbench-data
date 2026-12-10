@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-10T06:10:34.688Z"
+    "lastSync": "2026-12-10T11:40:59.234Z"
   },
   "categories": {
     "学习": {
@@ -469,7 +469,7 @@
                           "due": "2026-12-10",
                           "important": true,
                           "urgent": false,
-                          "done": false,
+                          "done": true,
                           "inQuadrant": true,
                           "note": "2026秋学期课程表：社会研究方法，线上直播，19:00-20:30，教室 1-303。",
                           "url": "https://www.eeo.cn/client/invoke/index.html"
