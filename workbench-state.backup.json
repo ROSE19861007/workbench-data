@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-09T14:36:06.561Z"
+    "lastSync": "2026-12-10T06:10:34.688Z"
   },
   "categories": {
     "学习": {
@@ -1651,7 +1651,7 @@
     },
     {
       "id": "nmwvjg57blgddg",
-      "title": "驾驶证换证",
+      "title": "驾驶证换证（七宝邮局）",
       "source": "事务",
       "important": true,
       "urgent": true,
@@ -1879,7 +1879,7 @@
       "source": "家庭",
       "important": false,
       "urgent": true,
-      "due": "",
+      "due": "2026-12-13",
       "dueTime": "",
       "remind": true,
       "remindLead": 5,
@@ -1995,7 +1995,7 @@
       "dueTime": "",
       "remind": true,
       "remindLead": 5,
-      "done": false,
+      "done": true,
       "note": "",
       "inQuadrant": true,
       "enabled": true,
