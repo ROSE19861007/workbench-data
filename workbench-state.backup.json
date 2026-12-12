@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-11T11:15:00.928Z"
+    "lastSync": "2026-12-12T09:18:08.911Z"
   },
   "categories": {
     "学习": {
@@ -1996,6 +1996,22 @@
       "remind": true,
       "remindLead": 5,
       "done": true,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmxk7bud1awcsg",
+      "title": "开出租车发票",
+      "source": "项目",
+      "important": false,
+      "urgent": false,
+      "due": "",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": false,
       "note": "",
       "inQuadrant": true,
       "enabled": true,
