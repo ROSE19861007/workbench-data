@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-12T09:18:08.911Z"
+    "lastSync": "2026-12-12T10:46:24.303Z"
   },
   "categories": {
     "学习": {
@@ -2008,6 +2008,22 @@
       "important": false,
       "urgent": false,
       "due": "",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": false,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmxk7bud2uvk19",
+      "title": "线下面授课",
+      "source": "学习",
+      "important": true,
+      "urgent": true,
+      "due": "2026-12-16",
       "dueTime": "",
       "remind": true,
       "remindLead": 5,
