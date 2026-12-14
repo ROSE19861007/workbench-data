@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-14T14:03:57.176Z"
+    "lastSync": "2026-12-14T14:04:25.432Z"
   },
   "categories": {
     "学习": {
@@ -2020,7 +2020,7 @@
     {
       "id": "nmxncfmehdtfwl",
       "title": "模拟远程机考",
-      "source": "事务",
+      "source": "学习",
       "important": true,
       "urgent": true,
       "due": "",
