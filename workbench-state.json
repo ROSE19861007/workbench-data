@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-14T14:04:25.432Z"
+    "lastSync": "2026-12-17T08:20:34.675Z"
   },
   "categories": {
     "学习": {
@@ -2021,6 +2021,22 @@
       "id": "nmxncfmehdtfwl",
       "title": "模拟远程机考",
       "source": "学习",
+      "important": true,
+      "urgent": true,
+      "due": "",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": false,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmxrahlta5556q",
+      "title": "支付代理记账费用",
+      "source": "事务",
       "important": true,
       "urgent": true,
       "due": "",
