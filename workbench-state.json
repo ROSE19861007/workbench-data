@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-20T05:52:11.838Z"
+    "lastSync": "2026-12-20T05:52:37.524Z"
   },
   "categories": {
     "学习": {
@@ -2075,7 +2075,7 @@
       "dueTime": "",
       "remind": true,
       "remindLead": 5,
-      "done": false,
+      "done": true,
       "note": "",
       "inQuadrant": true,
       "enabled": true,
@@ -2104,6 +2104,22 @@
       "important": true,
       "urgent": true,
       "due": "2027-01-03",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": false,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmxvfh988luxnm",
+      "title": "老年工作考试",
+      "source": "事务",
+      "important": false,
+      "urgent": false,
+      "due": "2027-01-09",
       "dueTime": "",
       "remind": true,
       "remindLead": 5,
