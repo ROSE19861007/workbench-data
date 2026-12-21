@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-21T03:59:19.787Z"
+    "lastSync": "2026-12-21T03:59:53.499Z"
   },
   "categories": {
     "学习": {
@@ -1733,7 +1733,7 @@
       "id": "nmx44bcdjw5kui",
       "title": "（愚园）微创手术复查门诊",
       "source": "家庭",
-      "important": false,
+      "important": true,
       "urgent": true,
       "due": "2026-12-25",
       "dueTime": "08:30",
