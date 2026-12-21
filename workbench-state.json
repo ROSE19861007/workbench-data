@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-21T02:27:55.526Z"
+    "lastSync": "2026-12-21T02:28:04.015Z"
   },
   "categories": {
     "学习": {
@@ -2120,6 +2120,22 @@
       "important": true,
       "urgent": true,
       "due": "2027-01-09",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": false,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmxwnnji2ewpbr",
+      "title": "更改复诊预约时间",
+      "source": "事务",
+      "important": false,
+      "urgent": true,
+      "due": "2026-12-21",
       "dueTime": "",
       "remind": true,
       "remindLead": 5,
