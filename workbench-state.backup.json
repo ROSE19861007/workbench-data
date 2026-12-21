@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-20T13:28:51.377Z"
+    "lastSync": "2026-12-21T02:29:56.758Z"
   },
   "categories": {
     "学习": {
@@ -1655,7 +1655,7 @@
       "source": "事务",
       "important": true,
       "urgent": true,
-      "due": "2026-12-20",
+      "due": "2026-12-21",
       "dueTime": "",
       "remind": true,
       "remindLead": 5,
@@ -1733,7 +1733,7 @@
       "id": "nmx44bcdjw5kui",
       "title": "（愚园）微创手术复查门诊",
       "source": "家庭",
-      "important": true,
+      "important": false,
       "urgent": true,
       "due": "2026-12-25",
       "dueTime": "08:30",
@@ -2128,6 +2128,22 @@
       "inQuadrant": true,
       "enabled": true,
       "url": ""
+    },
+    {
+      "id": "nmxwnnji2ewpbr",
+      "title": "更改复诊预约时间",
+      "source": "事务",
+      "important": true,
+      "urgent": true,
+      "due": "2026-12-21",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": false,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
     }
   ],
   "inspirationNotes": [
@@ -2135,11 +2151,6 @@
       "id": "nmtmvg08n9hhn7",
       "text": "不但如此，就是在患难中也是欢欢喜喜的；因为知道患难生忍耐， 忍耐生老练，老练生盼望； 盼望不至于羞耻，因为所赐给我们的圣灵将　神的爱浇灌在我们心里。 (罗马书 5:3-5 和合本)",
       "createdAt": "2026-09-04T11:29:56.104Z"
-    },
-    {
-      "id": "nmvafe4zanc61y",
-      "text": "士师记，雅歌",
-      "createdAt": "2026-10-16T03:47:15.867Z"
     },
     {
       "id": "nmw3p6gaolbadq",
