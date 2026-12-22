@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-22T08:05:35.189Z"
+    "lastSync": "2026-12-22T08:51:41.955Z"
   },
   "categories": {
     "学习": {
@@ -2140,6 +2140,22 @@
       "remind": true,
       "remindLead": 5,
       "done": true,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmxygsxkhctg6c",
+      "title": "驾照体检",
+      "source": "事务",
+      "important": true,
+      "urgent": true,
+      "due": "2026-12-23",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": false,
       "note": "",
       "inQuadrant": true,
       "enabled": true,
