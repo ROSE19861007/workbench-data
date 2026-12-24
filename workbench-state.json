@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-24T01:29:22.750Z"
+    "lastSync": "2026-12-24T11:43:05.116Z"
   },
   "categories": {
     "学习": {
@@ -1141,8 +1141,8 @@
       "id": "nmvvypecjl0vxo",
       "title": "牙齿复诊",
       "source": "家庭",
-      "important": false,
-      "urgent": false,
+      "important": true,
+      "urgent": true,
       "due": "2026-12-26",
       "dueTime": "12:00",
       "remind": false,
