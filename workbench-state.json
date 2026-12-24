@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-24T11:44:54.959Z"
+    "lastSync": "2026-12-24T11:45:02.654Z"
   },
   "categories": {
     "学习": {
@@ -2101,7 +2101,7 @@
       "id": "nmxvfh987i4ap9",
       "title": "个案工作考试",
       "source": "事务",
-      "important": false,
+      "important": true,
       "urgent": true,
       "due": "2027-01-03",
       "dueTime": "",
