@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-25T07:36:21.418Z"
+    "lastSync": "2026-12-25T12:28:56.932Z"
   },
   "categories": {
     "学习": {
@@ -2200,6 +2200,22 @@
       "important": false,
       "urgent": false,
       "due": "2027-02-25",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": false,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmy2yvud7jxfxz",
+      "title": "福建新中式办公室效果图",
+      "source": "项目",
+      "important": true,
+      "urgent": true,
+      "due": "",
       "dueTime": "",
       "remind": true,
       "remindLead": 5,
