@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-25T12:28:56.932Z"
+    "lastSync": "2026-12-27T04:45:19.690Z"
   },
   "categories": {
     "学习": {
@@ -2217,6 +2217,22 @@
       "urgent": true,
       "due": "",
       "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": false,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmy5d77gqta30d",
+      "title": "童桢牙齿复诊。",
+      "source": "家庭",
+      "important": false,
+      "urgent": false,
+      "due": "2027-02-20",
+      "dueTime": "12:30",
       "remind": true,
       "remindLead": 5,
       "done": false,
