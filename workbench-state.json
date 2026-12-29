@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-28T04:21:35.842Z"
+    "lastSync": "2026-12-29T04:15:12.921Z"
   },
   "categories": {
     "学习": {
@@ -2248,6 +2248,22 @@
       "important": true,
       "urgent": true,
       "due": "2026-12-30",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": false,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmy6rsojvkylh3",
+      "title": "吴承家打款5000",
+      "source": "项目",
+      "important": true,
+      "urgent": true,
+      "due": "",
       "dueTime": "",
       "remind": true,
       "remindLead": 5,
