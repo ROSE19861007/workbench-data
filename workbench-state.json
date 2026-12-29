@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-29T08:52:12.160Z"
+    "lastSync": "2026-12-29T08:52:21.444Z"
   },
   "categories": {
     "学习": {
@@ -2324,6 +2324,22 @@
     {
       "id": "nmy8gurbr4bmt2",
       "title": "环宇城施工管理发票。",
+      "source": "项目",
+      "important": true,
+      "urgent": true,
+      "due": "",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": false,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmy8gurbs4mr1x",
+      "title": "环宇城美善品采购发票。",
       "source": "项目",
       "important": true,
       "urgent": true,
