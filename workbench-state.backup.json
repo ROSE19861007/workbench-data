@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-29T04:22:00.675Z"
+    "lastSync": "2026-12-29T07:30:59.860Z"
   },
   "categories": {
     "学习": {
@@ -2268,6 +2268,22 @@
       "remind": true,
       "remindLead": 5,
       "done": true,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmy8e03t3wmwha",
+      "title": "检查纽多拿走账进款。",
+      "source": "项目",
+      "important": true,
+      "urgent": true,
+      "due": "",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": false,
       "note": "",
       "inQuadrant": true,
       "enabled": true,
