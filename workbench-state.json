@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-30T02:19:10.341Z"
+    "lastSync": "2026-12-30T14:45:17.618Z"
   },
   "categories": {
     "学习": {
@@ -2348,6 +2348,22 @@
       "remind": true,
       "remindLead": 5,
       "done": true,
+      "note": "",
+      "inQuadrant": true,
+      "enabled": true,
+      "url": ""
+    },
+    {
+      "id": "nmya8yfqy4js7t",
+      "title": "开业日申请确认函制作",
+      "source": "项目",
+      "important": true,
+      "urgent": true,
+      "due": "",
+      "dueTime": "",
+      "remind": true,
+      "remindLead": 5,
+      "done": false,
       "note": "",
       "inQuadrant": true,
       "enabled": true,
