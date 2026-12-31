@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-31T08:26:56.456Z"
+    "lastSync": "2026-12-31T08:27:58.516Z"
   },
   "categories": {
     "学习": {
@@ -2373,7 +2373,7 @@
       "id": "nmybavrelqob2x",
       "title": "缴二本学费",
       "source": "学习",
-      "important": true,
+      "important": false,
       "urgent": true,
       "due": "2027-02-21",
       "dueTime": "",
