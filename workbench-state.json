@@ -3,7 +3,7 @@
   "sync": {
     "url": "https://api.github.com/repos/rose19861007/workbench-data/contents/workbench-state.json",
     "token": "",
-    "lastSync": "2026-12-31T08:27:58.516Z"
+    "lastSync": "2027-01-01T08:27:26.894Z"
   },
   "categories": {
     "学习": {
@@ -2363,7 +2363,7 @@
       "dueTime": "",
       "remind": true,
       "remindLead": 5,
-      "done": false,
+      "done": true,
       "note": "",
       "inQuadrant": true,
       "enabled": true,
